@@ -3,7 +3,7 @@
   --bg:#f5f6f8; --surface:#fff; --line:#e3e6eb; --ink:#14181f; --mute:#667085;
   --accent:#2457d6; --accent-soft:#eaf0fd; --on-accent:#fff; --r:14px;
   --btn-bg:#14181f; --btn-fg:#fff; --btn-hover:#2a313d; --chip-ink:#3d4655;
-  --glow:var(--glow); --card-hover-line:#c5cfe6;
+  --glow:rgba(36,87,214,.11); --card-hover-line:#c5cfe6;
 }
 @media (prefers-color-scheme:dark){:root{
   --bg:#0f1318; --surface:#171c23; --line:#2a313b; --ink:#e9edf3; --mute:#9aa4b2;
@@ -24,6 +24,8 @@ body{font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(-
 /* Filters */
 .filters{width:290px;flex-shrink:0;position:sticky;top:20px;display:flex;flex-direction:column;gap:10px;padding:18px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);box-shadow:0 1px 2px rgba(16,24,40,.04)}
 .pct-field{font-weight:600;font-size:.85rem;color:var(--mute)}
+.pct-head{display:flex;align-items:center;justify-content:space-between}
+.pct-head label{cursor:pointer}
 .pct-field input{margin-top:6px;font-weight:800;font-size:1.6rem;padding:10px 14px;letter-spacing:-.01em}
 .filters input,.filters select{width:100%;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:.93rem;transition:border-color .2s,box-shadow .2s}
 .filters input:focus,.filters select:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft);outline:0}
@@ -39,7 +41,7 @@ body{font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(-
 
 /* Card: stays still; a soft glow follows the cursor behind the content */
 .card{position:relative;overflow:hidden;padding:18px;border-radius:var(--r);cursor:pointer;background:var(--surface);border:1px solid var(--line);box-shadow:0 1px 2px rgba(16,24,40,.04);transition:border-color .25s,box-shadow .25s;animation:in .4s ease both;animation-delay:calc(var(--i)*25ms)}
-.card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(36,87,214,.11),transparent 70%)}
+.card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),var(--glow),transparent 70%)}
 .card:hover{border-color:var(--card-hover-line);box-shadow:0 6px 18px rgba(16,24,40,.07)}
 .card:hover::before{opacity:1}
 .card>*{position:relative}
@@ -88,11 +90,14 @@ tbody tr:hover{background:var(--accent-soft)}
   .filter-toggle{display:flex}
   .toolbar{padding:0 16px 8px;justify-content:space-between}
   .filters{width:100%;position:static;display:none}
-  .filters.active{display:flex;animation:in .25s ease both}
+  .filters.active{display:grid;grid-template-columns:1fr 1fr;animation:in .25s ease both}
+  .filters.active .pct-field,.filters.active #collegeSearch,.filters.active .search-btn,.filters.active .ghost-btn,.filters.active .download-btn{grid-column:1/-1}
+  .filters input,.filters select{font-size:16px}
   .results{width:100%}
   .hero{padding:32px 16px 16px}
 }
 @media (max-width:600px){
+  .filters.active{grid-template-columns:1fr}
   .results{grid-template-columns:1fr}
   .modal-content{padding:20px 16px;margin:4vh auto}
   th,td{padding:8px 10px}
@@ -127,3 +132,9 @@ tbody tr:hover{background:var(--accent-soft)}
   #printArea table{width:100%;border-collapse:collapse;font-size:11px}
   #printArea th,#printArea td{border:1px solid #888;padding:5px 6px;color:#000;background:#fff}
 }
+/* Reset button */
+.reset-btn{width:32px;height:32px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--mute);cursor:pointer;transition:color .2s,border-color .2s}
+.reset-btn:hover{color:var(--accent);border-color:var(--accent)}
+.reset-btn.spin svg{animation:spin .55s ease}
+@keyframes spin{to{transform:rotate(-360deg)}}
+@media (pointer:coarse){.reset-btn{width:40px;height:40px}}

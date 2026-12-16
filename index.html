@@ -40,9 +40,15 @@
 
 <main class="main">
   <aside class="filters" id="filters">
-    <label class="pct-field">Your percentile
+    <div class="pct-field">
+      <div class="pct-head">
+        <label for="percentile">Your percentile</label>
+        <button type="button" class="reset-btn" id="resetBtn" onclick="resetFilters()" aria-label="Reset all filters" title="Reset filters">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+        </button>
+      </div>
       <input type="number" id="percentile" placeholder="e.g. 92.5" step="0.01" inputmode="decimal" />
-    </label>
+    </div>
     <input type="text" id="collegeSearch" placeholder="College name (optional)" />
     <select id="branch" aria-label="Branch"></select>
     <select id="course" aria-label="Course"></select>

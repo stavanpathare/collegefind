@@ -1,4 +1,5 @@
 let data = [];
+const EMPTY_HTML = document.getElementById('results').innerHTML;
 let currentCollegeData = [];
 let currentCourses = [];
 let activeCourse = '';
@@ -138,6 +139,18 @@ function applyUrl() {
   set('course', u.get('course')); set('district', u.get('district'));
   set('category', u.get('category')); set('gender', u.get('gender')); set('sort', u.get('sort') || 'high');
   filterData(true);
+}
+function resetFilters() {
+  ['percentile', 'collegeSearch', 'branch', 'district', 'category', 'gender'].forEach(id => { document.getElementById(id).value = ''; });
+  document.getElementById('sort').value = 'high';
+  populateCourses();
+  document.getElementById('course').value = '';
+  lastResults = []; shown = 0;
+  document.getElementById('results').innerHTML = EMPTY_HTML;
+  try { history.replaceState(null, '', location.pathname); } catch (e) {}
+  const b = document.getElementById('resetBtn');
+  b.classList.remove('spin'); void b.offsetWidth; b.classList.add('spin');
+  toast('Filters reset');
 }
 function copySearchLink() {
   writeUrl(readFilters());
