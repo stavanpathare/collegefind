@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta charset="UTF-8" />
    <!-- Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YKM86XV4GB"></script>
     <script>
@@ -9,17 +10,16 @@
       gtag('js', new Date());
       gtag('config', 'G-YKM86XV4GB');
     </script>
-<meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>College Finder | MHT CET College Predictor 2026</title>
-<meta name="description" content="Find engineering colleges in Maharashtra from your MHT CET percentile. Filter by branch, district, category and gender using 2026 CAP Round 1 cutoffs." />
-<meta name="keywords" content="MHT CET college predictor 2026, CET cutoff Maharashtra, engineering colleges by percentile, CET college finder" />
-<meta name="author" content="College Finder" />
+<title>College Finder | MHT CET College Predictor</title>
+<meta name="description" content="Free MHT CET college predictor. Enter your percentile to find Maharashtra engineering colleges by branch, district and category, using 2026 CAP Round 1 cutoffs." />
+<link rel="canonical" href="https://collegefind.netlify.app/" />
 <meta name="robots" content="index, follow" />
 <meta name="google-site-verification" content="yh-71o62KoYv-DYmOqUSHqqe1skYpYGv1SrpkGSXJMw" />
-<meta property="og:title" content="MHT CET College Predictor 2026" />
+<meta property="og:title" content="College Finder | MHT CET College Predictor" />
 <meta property="og:site_name" content="College Finder" />
-<meta property="og:description" content="Check colleges by percentile, category and branch." />
+<meta property="og:description" content="Free MHT CET college predictor. Enter your percentile to find Maharashtra engineering colleges by branch, district and category, using 2026 CAP Round 1 cutoffs." />
+<meta property="og:locale" content="en_IN" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://collegefind.netlify.app/" />
 <meta property="og:image" content="https://collegefind.netlify.app/Assets/banner.jpg" />
@@ -32,11 +32,99 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="style.css" />
+<style>
+.seo{max-width:52rem;margin:3rem auto;padding:0 1.25rem;line-height:1.7}
+.seo h2{margin:2.5rem 0 .75rem;line-height:1.3;font-size:1.35rem}
+.seo ol,.seo ul{padding-left:1.25rem}
+.seo details{border-bottom:1px solid rgba(128,128,128,.35);padding:.85rem 0}
+.seo summary{cursor:pointer;font-weight:700}
+.seo a{color:inherit;text-decoration:underline}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://collegefind.netlify.app/#website",
+   "url": "https://collegefind.netlify.app/",
+   "name": "College Finder",
+   "inLanguage": "en-IN"
+  },
+  {
+   "@type": "WebApplication",
+   "name": "MHT CET College Predictor",
+   "url": "https://collegefind.netlify.app/",
+   "description": "Free MHT CET college predictor. Enter your percentile to find Maharashtra engineering colleges by branch, district and category, using 2026 CAP Round 1 cutoffs.",
+   "applicationCategory": "EducationalApplication",
+   "operatingSystem": "Any",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How does this MHT CET college predictor work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Enter your percentile and search. The list shows options whose 2026 CAP Round 1 cutoff is between 1 point above and 15 points below your score. You can narrow it by branch, course, district, category and gender."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use 2026 cutoffs for 2027 admission?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use them as a guide, not a guarantee. Cutoffs change every year with the number of applicants, seat availability and branch demand."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a percentile the same as a percentage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. A percentage reflects your marks. A percentile shows the share of candidates who scored at or below you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do cutoffs change after CAP Round 1?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, they can move in later rounds as seats are accepted, upgraded or left vacant. This tool shows Round 1 only."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How should I build my option form?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Include some ambitious, some realistic and some safe choices, ordered by what you actually prefer. Confirm each college and course code in the official CAP documents."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is College Finder an official website?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. College Finder is an independent tool. Check all admission rules and dates with the State Common Entrance Test Cell, Maharashtra."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="hero">
-  <h1>MHT CET College Predictor</h1>
-  <p>Find engineering colleges in Maharashtra using 2026 CAP Round 1 cutoffs. Enter your percentile, then narrow by branch, district and category.</p>
+  <h1>MHT CET College Predictor 2027</h1>
+  <p>Find Maharashtra engineering colleges for your percentile, based on 2026 CAP Round 1 cutoffs.</p>
 </header>
 
 <div class="toolbar">
@@ -57,7 +145,7 @@
       </div>
       <input type="number" id="percentile" placeholder="e.g. 92.5" step="0.01" inputmode="decimal" />
     </div>
-    <input type="text" id="collegeSearch" placeholder="College name (optional)" />
+    <input type="text" id="collegeSearch" aria-label="College name" placeholder="College name (optional)" />
     <select id="branch" aria-label="Branch"></select>
     <select id="course" aria-label="Course"></select>
     <select id="district" aria-label="District"></select>
@@ -78,6 +166,34 @@
   </section>
 </main>
 
+<article class="seo">
+  <h2>How to find colleges by MHT CET percentile</h2>
+  <ol>
+    <li>Enter your percentile, including the decimals.</li>
+    <li>Choose your category and gender, then a branch or district if you have a preference.</li>
+    <li>Compare the cutoffs and save the colleges you like to your shortlist.</li>
+    <li>Verify each choice against the official cutoff list before filling your CAP option form.</li>
+  </ol>
+
+  <h2>Reading MHT CET cutoffs</h2>
+  <p>A cutoff is the closing score for one college, course and seat category in a particular round. The same branch can have very different cutoffs for different categories and seat types, so compare like with like.</p>
+  <ul>
+    <li><strong>Ambitious:</strong> cutoff at or slightly above your percentile.</li>
+    <li><strong>Realistic:</strong> cutoff a little below your percentile.</li>
+    <li><strong>Safe:</strong> cutoff well below your percentile. Admission is still not guaranteed.</li>
+  </ul>
+
+  <h2>MHT CET predictor questions</h2>
+  <details><summary>How does this MHT CET college predictor work?</summary><p>Enter your percentile and search. The list shows options whose 2026 CAP Round 1 cutoff is between 1 point above and 15 points below your score. You can narrow it by branch, course, district, category and gender.</p></details>
+  <details><summary>Can I use 2026 cutoffs for 2027 admission?</summary><p>Use them as a guide, not a guarantee. Cutoffs change every year with the number of applicants, seat availability and branch demand.</p></details>
+  <details><summary>Is a percentile the same as a percentage?</summary><p>No. A percentage reflects your marks. A percentile shows the share of candidates who scored at or below you.</p></details>
+  <details><summary>Do cutoffs change after CAP Round 1?</summary><p>Yes, they can move in later rounds as seats are accepted, upgraded or left vacant. This tool shows Round 1 only.</p></details>
+  <details><summary>How should I build my option form?</summary><p>Include some ambitious, some realistic and some safe choices, ordered by what you actually prefer. Confirm each college and course code in the official CAP documents.</p></details>
+  <details><summary>Is College Finder an official website?</summary><p>No. College Finder is an independent tool. Check all admission rules and dates with the State Common Entrance Test Cell, Maharashtra.</p></details>
+
+  <p>Official admission notices: <a href="https://cetcell.mahacet.org/" target="_blank" rel="noopener">State CET Cell, Maharashtra</a>.</p>
+</article>
+
 <div id="collegeModal" class="modal" role="dialog" aria-modal="true">
   <div class="modal-content">
     <button class="close" aria-label="Close">&times;</button>
@@ -86,7 +202,7 @@
 </div>
 
 <footer class="footer">
-  <p>&copy; 2026 Created by <a href="http://stavanlabs.is-a.dev" class="stavan-labs" target="_blank" rel="noopener">Stavan Labs</a>. All rights reserved.</p>
+  <p>&copy; 2026 Created by <a href="https://stavanlabs.is-a.dev" class="stavan-labs" target="_blank" rel="noopener">Stavan Labs</a>. All rights reserved.</p>
 </footer>
 
 <div id="printArea"></div>
